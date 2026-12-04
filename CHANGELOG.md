@@ -3,6 +3,19 @@
 All notable changes to Noorjahan for qBittorrent are documented here.
 Download the latest release at [noorjahan.hamim2964.workers.dev](https://noorjahan.hamim2964.workers.dev/#download).
 
+## 1.3.3
+Web UI only. The desktop themes are the same files as 1.3.2.
+- **New: checkboxes for selecting several torrents.** Requested by [@sunilnc](https://github.com/sunilnc) in [#12](https://github.com/chiefhamim/noorjahan-qbittorrent/issues/12). Each row of the torrent list starts with a checkbox.
+  - Tick boxes to build a selection without holding Ctrl. **Shift**+click ticks or clears a whole range.
+  - The box in the column header ticks or clears every torrent the current filter shows, and turns to a dash when only some are ticked.
+  - A ticked box is an ordinary selection, so the toolbar, the right-click menu and the keyboard shortcuts all act on exactly the ticked torrents. A plain click on a row still selects just that row.
+  - Don't need them? Right-click any column header and untick **Checkboxes**.
+- **New: a selection bar.** As soon as two or more torrents are selected (or one is ticked), a frosted bar rises at the bottom of the list with the count, **Start**, **Stop**, **Force start**, **Force recheck**, **Remove** and **⋯**, which opens the full right-click menu (category, tags, limits, location and so on). **×** clears the selection. On narrow windows the buttons fold to icons; on a phone the bar sits just above the status bar.
+- **New: drag a box to select.** Requested by [@sunilnc](https://github.com/sunilnc) in [#13](https://github.com/chiefhamim/noorjahan-qbittorrent/issues/13). Press on the list and drag: every row the box touches is selected, and the list scrolls when you reach its top or bottom edge.
+  - Hold **Ctrl** (**Cmd** on a Mac) to add to what is already selected. Press `Esc` mid-drag to cancel and get the old selection back.
+  - A press that moves less than 5 px is still a normal click, so double-clicking, right-clicking and dragging column headers work as before. Touch screens keep scrolling as usual.
+- Checked side by side against 1.3.2 on the same torrents: every tab, filter, dialog, Options page, menu and action behaves the same, and row height, padding and column widths are unchanged apart from the new column.
+
 ## 1.3.2
 - **New in the Web UI: drag and drop to add torrents.** Requested by [@sunilnc](https://github.com/sunilnc) in [#11](https://github.com/chiefhamim/noorjahan-qbittorrent/issues/11). Drag `.torrent` files anywhere onto the page (list, sidebar, toolbar or status bar) and a full-window drop zone shows what will happen.
   - One file opens the Add Torrent dialog, filled in, so you can pick the category and save path.

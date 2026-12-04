@@ -9,7 +9,7 @@ Light and Dark · Regular and Compact · a matching Web UI
 
 <br>
 
-[![Version](https://img.shields.io/badge/version-1.3.2-1D786B?style=flat-square)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-1.3.3-1D786B?style=flat-square)](CHANGELOG.md)
 [![qBittorrent](https://img.shields.io/badge/qBittorrent-4.6%2B-55514C?style=flat-square)](https://www.qbittorrent.org)
 [![Web UI](https://img.shields.io/badge/Web%20UI-5.2%2B-55514C?style=flat-square)](https://noorjahan.hamim2964.workers.dev/#webui)
 [![License](https://img.shields.io/badge/license-GPL--2.0-55514C?style=flat-square)](LICENSE)
@@ -102,6 +102,8 @@ The theme works without Inter and falls back to Segoe UI. Inter gives the exact 
 3. Hard-refresh the page (`Ctrl+F5`).
 
 To add torrents, drop `.torrent` files (one or many), magnet links or torrent URLs anywhere on the page. One file opens the Add Torrent dialog; several ask whether to add them all or review each one. Hold **Shift** while dropping to add them straight away with your default settings.
+
+To work on several torrents at once, tick the checkboxes at the start of each row (Shift+click ticks a range, the header box ticks everything shown), or press on an empty part of a row and drag a box across the rows you want (hold **Ctrl** to add to what is already selected, `Esc` to cancel). A bar at the bottom of the list shows how many are selected, with **Start**, **Stop**, **Force start**, **Force recheck**, **Remove** and **⋯** for everything else in the right-click menu. Don't need the checkboxes? Right-click a column header and untick **Checkboxes**.
 
 <details>
 <summary><b>Updating the Web UI</b></summary>
